@@ -1,0 +1,398 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Services | MatrixMode Luxury Salon</title>
+
+    <link rel="stylesheet"
+          href="{% static 'css/services.css' %}">
+    <link rel="stylesheet"
+        href="{% static 'css/headFoot.css' %}">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="left-header">
+
+        <img src="{% static 'images/logo.jpg' %}"
+             alt="logo">
+
+        <div class="logo">
+
+            <span>M</span>
+            <span>a</span>
+            <span>t</span>
+            <span>r</span>
+            <span>i</span>
+            <span>x</span>
+            <span>M</span>
+            <span>o</span>
+            <span>d</span>
+            <span>e</span>
+
+        </div>
+
+    </div>
+
+    <nav>
+
+        <a href="{% url 'home' %}"
+        class="{% if request.path == '/' %}active{% endif %}">
+        Home
+        </a>
+
+        <a href="{% url 'about' %}"
+        class="{% if request.path == '/about/' %}active{% endif %}">
+        About
+        </a>
+
+        <a href="{% url 'services' %}"
+        class="{% if request.path == '/services/' %}active{% endif %}">
+        Services
+        </a>
+
+        <a href="{% url 'gallery' %}"
+        class="{% if request.path == '/gallery/' %}active{% endif %}">
+        Gallery
+        </a>        
+        
+        <a href="{% url 'contact' %}"
+        class="{% if request.path == '/contact/' %}active{% endif %}">
+        Contact
+        </a>
+
+        <a href="#" class="book-btn">
+            Book Now
+        </a>
+
+    </nav>
+
+</header>
+
+<section class="services-hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            OUR SERVICES
+        </div>
+
+        <h1>
+            Premium Grooming &<br>
+            Beauty Solutions
+        </h1>
+
+    </div>
+
+</section>
+
+
+<section class="services-intro">
+
+    <div class="section-small">
+        WHAT WE OFFER
+    </div>
+
+    <h2>
+        Designed Around Your Style
+    </h2>
+
+    <p>
+        Every service at MatrixMode is tailored to suit your
+        personality, lifestyle and preferences. Our team
+        combines modern techniques with professional expertise
+        to deliver exceptional results.
+    </p>
+
+</section>
+
+
+<section class="service-category">
+
+    <div class="service-image">
+
+        <img src="{% static 'images/salon1.png' %}"
+             alt="Hair Styling">
+
+    </div>
+
+    <div class="service-content">
+
+        <div class="section-small">
+            HAIR SERVICES
+        </div>
+
+        <h2>
+            Hair Styling & Haircuts
+        </h2>
+
+        <ul>
+
+            <li>Premium Haircuts</li>
+            <li>Hair Styling</li>
+            <li>Hair Wash & Blow Dry</li>
+            <li>Hair Coloring</li>
+            <li>Hair Spa</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<section class="service-category reverse">
+
+    <div class="service-image">
+
+        <img src="{% static 'images/salon2.png' %}"
+             alt="Beard Grooming">
+
+    </div>
+
+    <div class="service-content">
+
+        <div class="section-small">
+            GROOMING
+        </div>
+
+        <h2>
+            Beard & Men's Grooming
+        </h2>
+
+        <ul>
+
+            <li>Beard Shaping</li>
+            <li>Premium Shaving</li>
+            <li>Mustache Styling</li>
+            <li>Face Cleanup</li>
+            <li>Luxury Grooming Packages</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<section class="service-category">
+
+    <div class="service-image">
+
+        <img src="{% static 'images/salon3.png' %}"
+             alt="Facial">
+
+    </div>
+
+    <div class="service-content">
+
+        <div class="section-small">
+            SKIN CARE
+        </div>
+
+        <h2>
+            Facial & Skin Treatments
+        </h2>
+
+        <ul>
+
+            <li>Deep Cleansing Facial</li>
+            <li>Glow Facial</li>
+            <li>Hydrating Treatment</li>
+            <li>Anti-Tan Treatment</li>
+            <li>Skin Rejuvenation</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<section class="service-category reverse">
+
+    <div class="service-image">
+
+        <img src="{% static 'images/salon1.png' %}"
+             alt="Hair Treatment">
+
+    </div>
+
+    <div class="service-content">
+
+        <div class="section-small">
+            TREATMENTS
+        </div>
+
+        <h2>
+            Hair Care & Restoration
+        </h2>
+
+        <ul>
+
+            <li>Hair Spa Therapy</li>
+            <li>Keratin Treatment</li>
+            <li>Protein Treatment</li>
+            <li>Scalp Care</li>
+            <li>Hair Nourishment Therapy</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<section class="why-services">
+
+    <div class="section-small">
+        WHY MATRIXMODE
+    </div>
+
+    <h2>
+        Professional Care You Can Trust
+    </h2>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            Certified Professionals
+        </div>
+
+        <div class="why-card">
+            Premium Products
+        </div>
+
+        <div class="why-card">
+            Luxury Environment
+        </div>
+
+        <div class="why-card">
+            Personalized Styling
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="services-cta">
+
+    <h2>
+        Ready To Transform Your Look?
+    </h2>
+
+    <a href="#">
+        Book Appointment
+    </a>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <img src="{% static 'images/logo.jpg' %}"
+                 alt="MatrixMode">
+
+            <h3>MatrixMode</h3>
+
+            <p>
+                Premium salon experience focused on style,
+                grooming and confidence. Every service is
+                tailored to your personality and delivered
+                with professional excellence.
+            </p>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Visit Us</h3>
+
+            <a href="https://maps.google.com/?q=Shop+No+73+Sch+No+103+Kesharbagh+Main+Road+Indore"
+               target="_blank">
+
+                📍 Shop No. 73, Scheme No. 103,
+                Kesharbagh Main Road,
+                Indore (M.P.)
+
+            </a>
+
+            <a href="tel:+919301146988">
+                📞 +91 93011 46988
+            </a>
+
+            <a href="mailto:info@matrixmode.com">
+                ✉ info@matrixmode.com
+            </a>
+
+
+        </div>
+
+        <div class="footer-social">
+
+            <h3>Follow Us</h3>
+
+            <p>
+                Stay connected for latest styles,
+                offers and salon updates.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 MatrixMode Luxury Unisex Salon and Academy.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<script src="{% static 'javascript/about.js' %}"></script>
+
+</body>
+</html>

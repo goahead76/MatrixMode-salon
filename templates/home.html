@@ -1,0 +1,524 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MatrixMode Luxury Salon</title>
+
+    <meta name="description"
+          content="Luxury salon offering premium hair styling, beard grooming, facial and beauty services.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="{% static 'css/home.css' %}">
+
+    <link rel="stylesheet"
+            href="{% static 'css/headFoot.css' %}">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="left-header">
+
+        <img src="{% static 'images/logo.jpg' %}"
+             alt="logo">
+
+        <div class="logo">
+
+            <span>M</span>
+            <span>a</span>
+            <span>t</span>
+            <span>r</span>
+            <span>i</span>
+            <span>x</span>
+            <span>M</span>
+            <span>o</span>
+            <span>d</span>
+            <span>e</span>
+
+        </div>
+
+    </div>
+
+    <nav>
+
+        <a href="{% url 'home' %}"
+        class="{% if request.path == '/' %}active{% endif %}">
+        Home
+        </a>
+
+        <a href="{% url 'about' %}"
+        class="{% if request.path == '/about/' %}active{% endif %}">
+        About
+        </a>
+
+        <a href="{% url 'services' %}"
+        class="{% if request.path == '/services/' %}active{% endif %}">
+        Sevices
+        </a>
+
+        <a href="{% url 'gallery' %}"
+        class="{% if request.path == '/gallery/' %}active{% endif %}">
+        Gallery
+        </a>        
+        
+        <a href="{% url 'contact' %}"
+        class="{% if request.path == '/contact/' %}active{% endif %}">
+        Contact
+        </a>
+
+        <a href="#" class="book-btn">
+            Book Now
+        </a>
+
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="slides">
+
+        <div class="slide slide1"></div>
+        <div class="slide slide2"></div>
+        <div class="slide slide3"></div>
+
+    </div>
+
+    <div class="hero-content">
+
+        <div class="hero-small">
+            STYLE THAT DEFINES YOU
+        </div>
+
+        <div class="hero-big">
+            LOOK GOOD,<br>
+            FEEL <span>AMAZING</span>
+        </div>
+
+        <div class="hero-text">
+
+            Experience premium hair,
+            beauty and grooming services
+            in a luxurious and relaxing
+            environment.
+
+        </div>
+
+        <div class="hero-buttons">
+
+            <a href="#"
+               class="primary-btn">
+                Book Appointment
+            </a>
+
+            <a href="#services"
+               class="secondary-btn">
+                Our Services
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="services"
+         id="services">
+
+    <div class="service-top">
+
+        <div class="service-small">
+            OUR SERVICES
+        </div>
+
+        <div class="service-big">
+            Beauty & Style,
+            <span>Perfected</span>
+        </div>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-title">Hair Styling</div>
+            <div class="card-text">
+                Trendy premium haircuts with modern styling.
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">Vedic Rituals</div>
+            <div class="card-text">
+                Traditional wellness rituals and care.
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">Beard Grooming</div>
+            <div class="card-text">
+                Precision beard shaping and styling.
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">Skin & Facial</div>
+            <div class="card-text">
+                Rejuvenating treatments for glowing skin.
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">Hair Treatments</div>
+            <div class="card-text">
+                Spa and nourishment treatments for healthy hair.
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="reviews">
+
+    <div class="review-overlay"></div>
+
+    <div class="review-container">
+
+        <div class="review-small">
+            CLIENT TESTIMONIALS
+        </div>
+
+        <div class="review-big">
+            What Our Clients Say
+        </div>
+
+        <div class="review-slider">
+
+            <div class="review active">
+
+                <div class="review-stars">★★★★★</div>
+
+                <div class="review-text">
+                    Loved my experience at this new salon! The staff is super friendly, the place is clean, and my haircut turned out perfect .✨
+                </div>
+
+                <div class="review-name">
+                    - Aditi
+                </div>
+
+            </div>
+
+            <div class="review">
+
+                <div class="review-stars">★★★★★</div>
+
+                <div class="review-text">
+                   "I had a wonderful experience at this unisex salon. The ambiance is modern and well-maintained, and the staff is both skilled and polite. From haircuts to skincare, every service is handled with care, using quality products and proper hygiene. What I really appreciated was how the stylists gave personalized suggestions suited to my look. Prices are fair for the quality offered. Highly recommend for both men and women who want a professional yet comfortable salon experience."
+
+                </div>
+
+                <div class="review-name">
+                    - Rahul Darbar
+                </div>
+
+            </div>
+
+            <div class="review">
+
+                <div class="review-stars">★★★★★</div>
+
+                <div class="review-text">
+                   " I had a wonderful experience at this unisex salon. The ambiance is modern and well-maintained, and the staff is both skilled and polite. From haircuts to skincare, every service is handled with care, using quality products and proper hygiene. What I really appreciated was how the stylists gave personalized suggestions suited to my look. Prices are fair for the quality offered. Highly recommend for both men and women who want a professional yet comfortable salon experience."
+
+                </div>
+
+                <div class="review-name">
+                    - Poorva Pancholi
+                </div>
+
+            </div>
+
+            <div class="review">
+
+                <div class="review-stars">★★★★★</div>
+
+                <div class="review-text">
+                    "Great service!! I have recently got an haircut from this salon and the result was amazing what I wanted they literally give me exact same haircut! Must visit"
+                </div>
+
+                <div class="review-name">
+                    - Khushi Verma
+                </div>
+
+            </div>
+
+            <div class="review">
+
+                <div class="review-stars">★★★★★</div>
+
+                <div class="review-text">
+                    "Best Salon I have ever seen in Indore.🥰 I'll suggest Everyone to visit at least once"
+                </div>
+
+                <div class="review-name">
+                   - Udairaj Singh Chouhan
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="review-buttons">
+
+            <button class="left">
+                &#10094;
+            </button>
+
+            <button class="right">
+                &#10095;
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="trust-section">
+
+    <div class="trust-container">
+
+        <div class="trust-left">
+
+            <div class="trust-small">
+                WHY CHOOSE MATRIXMODE
+            </div>
+
+            <div class="trust-big">
+                We Understand<br>
+                <span>Your Style</span>
+            </div>
+
+        </div>
+
+        <div class="trust-right">
+
+            <p>
+                We take great care to listen to our clients' wants and
+                needs before putting our expertise to work. Your voice
+                matters and your style comes first.
+            </p>
+
+            <p>
+                Every service at MatrixMode carries the mark of
+                professional excellence. From precision haircuts and
+                beard grooming to advanced hair and skin treatments,
+                our team focuses on delivering results that suit your
+                personality and lifestyle.
+            </p>
+
+            <p>
+                Styling with experience. Understanding individual
+                preferences. Delivering premium salon services in a
+                welcoming and luxurious environment. That's what makes
+                MatrixMode different.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="appointment">
+
+    <div class="appointment-overlay"></div>
+
+    <div class="appointment-container">
+
+        <div class="appointment-left">
+
+            <div class="appointment-small">
+                BOOK YOUR APPOINTMENT
+            </div>
+
+            <div class="appointment-big">
+                Ready For Your<br>
+                <span>Next Look?</span>
+            </div>
+
+            <div class="appointment-text">
+                Experience premium hair styling, beard grooming,
+                skin care and luxury salon services tailored to
+                your personality and style.
+            </div>
+
+            <div class="appointment-stats">
+
+                <div class="stat-box">
+                    <h3>1800+</h3>
+                    <p>Haircuts</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>3600+</h3>
+                    <p>Happy Clients</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>1100+</h3>
+                    <p>Hair Treatments</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>★★★★&#x2bea;</h3>
+                    <p>Average Rating</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="appointment-right">
+
+            <form class="appointment-form">
+
+                <input type="text"
+                       placeholder="Your Name">
+
+                <input type="tel"
+                       placeholder="Phone Number">
+
+                <select>
+                    <option>Select Service</option>
+                    <option>Hair Styling</option>
+                    <option>Beard Grooming</option>
+                    <option>Hair Treatment</option>
+                    <option>Facial & Skin Care</option>
+                </select>
+
+                <input type="date">
+
+                <input type="time">
+
+                <textarea rows="3"
+                          placeholder="Write Your Message"></textarea>
+
+                <button type="submit">
+                    BOOK NOW
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <img src="{% static 'images/logo.jpg' %}"
+                 alt="MatrixMode">
+
+            <h3>MatrixMode</h3>
+
+            <p>
+                Premium salon experience focused on style,
+                grooming and confidence. Every service is
+                tailored to your personality and delivered
+                with professional excellence.
+            </p>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Visit Us</h3>
+
+            <a href="https://maps.google.com/?q=Shop+No+73+Sch+No+103+Kesharbagh+Main+Road+Indore"
+               target="_blank">
+
+                📍 Shop No. 73, Scheme No. 103,
+                Kesharbagh Main Road,
+                Indore (M.P.)
+
+            </a>
+
+            <a href="tel:+919301146988">
+                📞 +91 93011 46988
+            </a>
+
+            <a href="mailto:info@matrixmode.com">
+                ✉ vaidehee90@gmail.com
+            </a>
+
+
+        </div>
+
+        <div class="footer-social">
+
+            <h3>Follow Us</h3>
+
+            <p>
+                Stay connected for latest styles,
+                offers and salon updates.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 MatrixMode Luxury Unisex Salon and Academy.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<script src="{% static 'javascript/home.js' %}"></script>
+
+</body>
+</html>

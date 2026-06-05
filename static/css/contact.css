@@ -1,0 +1,274 @@
+body{
+    background:#F6F0EA;
+    color:#2f241f;
+}
+
+/* HERO */
+
+.contact-hero{
+    position:relative;
+    height:70vh;
+
+    background:
+    url("../images/salon3.png");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+
+    background:
+    rgba(0,0,0,.72);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+
+    height:100%;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.hero-small{
+    color:#D2A35D;
+    letter-spacing:5px;
+    margin-bottom:15px;
+}
+
+.hero-content h1{
+    color:white;
+
+    font-size:
+    clamp(55px,6vw,110px);
+
+    font-family:
+    'Cormorant Garamond',
+    serif;
+}
+
+/* CONTACT INFO */
+
+.contact-info{
+    padding:100px 80px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:30px;
+}
+
+.info-card{
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 25px
+    rgba(0,0,0,.05);
+}
+
+.info-card h3{
+    color:#D2A35D;
+    margin-bottom:15px;
+}
+
+/* CONTACT FORM */
+
+.contact-section{
+    padding:120px 80px;
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 1fr;
+
+    gap:80px;
+
+    align-items:center;
+}
+
+.section-small{
+    color:#D2A35D;
+
+    letter-spacing:5px;
+
+    margin-bottom:15px;
+}
+
+.contact-left h2{
+    font-size:
+    clamp(45px,4vw,80px);
+
+    font-family:
+    'Cormorant Garamond',
+    serif;
+
+    margin-bottom:25px;
+}
+
+.contact-left p{
+    line-height:2;
+}
+
+.contact-form{
+    background:white;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+
+    box-shadow:
+    0 15px 40px
+    rgba(0,0,0,.05);
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea{
+    padding:18px;
+
+    border:1px solid #ddd;
+
+    border-radius:12px;
+
+    outline:none;
+}
+
+.contact-form button{
+    border:none;
+
+    background:#D2A35D;
+
+    color:white;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+}
+
+/* HOURS */
+
+.hours{
+    padding:120px 80px;
+
+    text-align:center;
+}
+
+.hours h2{
+    font-size:
+    clamp(45px,4vw,75px);
+
+    margin-bottom:50px;
+
+    font-family:
+    'Cormorant Garamond',
+    serif;
+}
+
+.hours-grid{
+    max-width:700px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 1fr;
+
+    gap:20px;
+
+    font-size:18px;
+}
+
+/* MAP */
+
+.map-section{
+    padding:0 80px 120px;
+}
+
+.map-section iframe{
+    width:100%;
+    height:500px;
+
+    border:none;
+
+    border-radius:30px;
+}
+
+/* CTA */
+
+.contact-cta{
+    background:#1a1412;
+
+    text-align:center;
+
+    padding:120px 20px;
+}
+
+.contact-cta h2{
+    color:white;
+
+    font-size:
+    clamp(45px,4vw,80px);
+
+    margin-bottom:30px;
+
+    font-family:
+    'Cormorant Garamond',
+    serif;
+}
+
+.contact-cta a{
+    text-decoration:none;
+
+    background:#D2A35D;
+
+    color:white;
+
+    padding:18px 40px;
+
+    border-radius:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .contact-info,
+    .contact-section{
+        grid-template-columns:1fr;
+    }
+
+    .contact-info,
+    .contact-section,
+    .hours,
+    .map-section{
+        padding-left:25px;
+        padding-right:25px;
+    }
+
+    .hours-grid{
+        grid-template-columns:1fr;
+    }
+}
